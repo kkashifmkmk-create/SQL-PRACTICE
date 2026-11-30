@@ -1,0 +1,2 @@
+-- Day 1 - My First SQL Practice
+SELECT * FROM City;
