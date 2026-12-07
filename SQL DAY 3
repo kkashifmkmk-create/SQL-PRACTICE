@@ -1,0 +1,4 @@
+select distinct city from station 
+where UPPER(left(city,1 )) not in ('A','E','I','O','U')
+OR UPPER (RIGHT(CITY,1)) NOT IN ('A','E','I','O','U');
+
